@@ -1,8 +1,8 @@
-# GR Data Flow
-
 This shows the data flow for Maharashtra GRs through different
 repositories in the end to land up at https://mahsummary.orgpedia.in/
 where weekly sumamries of Maharashtra GRs are published.
+
+## Workflow Diagram
 
 ```mermaid
 graph TD;
@@ -19,7 +19,7 @@ graph TD;
       click site.mahsummary "https://github.com/orgpedia/site.mahsummary" "site.mahsummary";
 ```
 
-# Execution Times
+## Execution Times
 
    - mahgetGR: This job runs everynight at 11:00 am
    - mah{dept*}: These 33 jobs runs everynight at 3:00 am
