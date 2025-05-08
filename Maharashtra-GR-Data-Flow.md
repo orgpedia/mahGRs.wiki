@@ -114,7 +114,7 @@ graph LR;
 
 ## Execution Times
 
-   - mahgetGR: This job runs everynight at 11:00 pad
+   - mahgetGR: This job runs everynight at 11:00 pm
    - mah{dept*}: These 33 jobs runs everynight at 3:00 am
    - mahGR: This jobs consolidates data from all mah{dept} repositories and runs every morning at 9:00 am.
    - site.mahsummary: This jobs publishes the website and runs every day at 11:00 am.
